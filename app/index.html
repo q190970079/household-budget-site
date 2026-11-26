@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget</title>
+<meta name="description" content="HomeLedger: a household budget that lives in your browser. Monthly income and spending, category budgets, savings goals and reports — no account, no network.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="#/"><span class="mark" aria-hidden="true">H</span> Home<b>Ledger</b></a>
+    <p class="tagline">The Rivera household budget &middot; November 2026</p>
+  </div>
+  <nav class="navwrap" aria-label="Sections">
+    <div class="wrap nav" id="nav">
+      <a href="#/" data-route="">Overview</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budgets" data-route="budgets">Budgets</a>
+      <a href="#/goals" data-route="goals">Savings goals</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+      <a href="#/about" data-route="about">About &amp; how to use</a>
+    </div>
+  </nav>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="wrap foot">
+  <p>HomeLedger keeps the Rivera household budget for November 2026. All figures are a worked example; anything you add is stored only in this browser, on this device, and never sent anywhere.</p>
+  <p><a href="#/about">How the figures work</a> &middot; <a href="#/transactions">Add a transaction</a></p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
